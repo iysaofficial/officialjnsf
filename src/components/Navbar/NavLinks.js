@@ -10,27 +10,27 @@ const NavLinks = () => {
   return (
     <>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         smooth
         to="/#hero"
       >
         Utama
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         smooth
         to="/#about"
       >
         Tentang
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/Faq"
       >
         Faq
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/ListofWinner"
       >
         Daftar Pemenang
@@ -39,31 +39,31 @@ const NavLinks = () => {
         href="/Kurasipage"
         target="_blank"
         rel="noopener noreferrer"
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         smooth
       >
         Kurasi
       </a>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/CertificateSupervisor"
       >
         Certificate
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/Mediacoverage"
       >
         Media Coverage
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/Gallery"
       >
         Galeri
       </HashLink>
       <HashLink
-        className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+        className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
         to="/contact#contact"
       >
         Kontak
@@ -71,7 +71,7 @@ const NavLinks = () => {
 
       {keadaan === "buka" && (
         <HashLink
-          className="px-4 font-extrabold text-gray-500 hover:text-[#101084]"
+          className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084]"
           to="/homeindo"
         >
           Pendaftaran
@@ -84,7 +84,7 @@ const NavLinks = () => {
         onMouseLeave={() => setIsGuideBookOpen(false)}
       >
         <button 
-          className="px-4 font-extrabold text-gray-500 hover:text-[#101084] inline-flex items-center"
+          className="px-4 xl:px-2 2xl:px-4 whitespace-nowrap font-extrabold text-gray-500 hover:text-[#101084] inline-flex items-center"
           onClick={() => setIsGuideBookOpen(!isGuideBookOpen)}
         >
           Buku Panduan
@@ -93,7 +93,7 @@ const NavLinks = () => {
           </svg>
         </button>
         {isGuideBookOpen && (
-          <div className="lg:absolute relative left-0 mt-2 bg-white text-gray-500 lg:shadow-lg rounded-md min-w-[120px] z-50 flex flex-col border lg:border-none">
+          <div className="xl:absolute relative left-0 mt-2 bg-white text-gray-500 xl:shadow-lg rounded-md min-w-[120px] z-50 flex flex-col border xl:border-none">
             {guidebook && (
               <>
                 <a href={guidebook.url} target="_blank" rel="noopener noreferrer" data-iysa-panduan="JNSF" className="block px-4 py-2 hover:bg-gray-100 hover:text-[#101084] font-extrabold" role="menuitem">{identitas?.tahun ?? "Buku Panduan"}</a>
